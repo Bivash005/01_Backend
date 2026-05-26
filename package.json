@@ -1,0 +1,25 @@
+{
+  "name": "chai-aur-backend",
+  "version": "1.0.0",
+  "description": "backend development from youtube course",
+  "keywords": [
+    "javascript",
+    "backend",
+    "chai"
+  ],
+  "homepage": "https://github.com/Bivash005/01_Backend#readme",
+  "bugs": {
+    "url": "https://github.com/Bivash005/01_Backend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Bivash005/01_Backend.git"
+  },
+  "license": "ISC",
+  "author": "Bivash",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
